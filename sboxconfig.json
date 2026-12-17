@@ -1,0 +1,76 @@
+[
+    {
+        "DisplayName": "Server Name",
+        "Category": "s&box:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Server title players see (+hostname)",
+        "Keywords": "server,name,hostname,title",
+        "FieldName": "ServerName",
+        "InputType": "text",
+        "ParamFieldName": "ServerName",
+        "IncludeInCommandLine": false,
+        "Required": true,
+        "DefaultValue": "Mimeworks s&box",
+        "Placeholder": "Mimeworks s&box",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Game Package",
+        "Category": "s&box:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Package ident of the game to load (first value of +game), in the form org.game",
+        "Keywords": "game,package,gamemode,mode",
+        "FieldName": "GamePackage",
+        "InputType": "text",
+        "ParamFieldName": "GamePackage",
+        "IncludeInCommandLine": false,
+        "Required": true,
+        "DefaultValue": "facepunch.sandbox",
+        "Placeholder": "facepunch.sandbox",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Map Package",
+        "Category": "s&box:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Package ident of the map (second value of +game). Leave empty if the game picks its own map.",
+        "Keywords": "map,level,package",
+        "FieldName": "MapPackage",
+        "InputType": "text",
+        "ParamFieldName": "MapPackage",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "facepunch.flatgrass",
+        "Placeholder": "facepunch.flatgrass",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Custom Arguments",
+        "Category": "s&box:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Extra launch arguments, for example +net_game_server_token <token> for a persistent Steam ID. Don't repeat arguments AMP already sets.",
+        "Keywords": "custom,command,line,arguments,token",
+        "FieldName": "CustomArgs",
+        "InputType": "text",
+        "ParamFieldName": "CustomArgs",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "",
+        "Placeholder": "+net_game_server_token <token>",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Server Branch",
+        "Category": "s&box:stadia_controller",
+        "Subcategory": "Steam Downloads:download:2",
+        "Description": "Steam branch to install. Players must be on the same branch to join. Update the server after switching.",
+        "Keywords": "steam,branch,beta,staging",
+        "FieldName": "ServerBranch",
+        "InputType": "enum",
+        "ParamFieldName": "ServerBranch",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "public",
+        "EnumValues": {
+            "public": "Public",
+            "staging": "Staging"
+        }
+    }
+]

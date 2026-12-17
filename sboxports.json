@@ -1,0 +1,16 @@
+[
+    {
+        "Protocol": "Both",
+        "Port": 27015,
+        "Ref": "GamePort",
+        "Name": "Game Port",
+        "Description": "Port the server listens on (+port). Players normally join through the Steam relay, so forwarding it is optional."
+    },
+    {
+        "Protocol": "Both",
+        "Port": 27016,
+        "Ref": "QueryPort",
+        "Name": "Query Port",
+        "Description": "Port for server info queries such as player count and map (+net_query_port)"
+    }
+]
