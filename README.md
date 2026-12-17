@@ -12,7 +12,7 @@ Custom CubeCoders AMP Generic-module templates for games that CubeCoders doesn't
 
 | Template | Files | Notes |
 |---|---|---|
-| s&box | `sbox*.kvp`, `sbox*.json` | Linux only. Server app 1892930. About 8 GB download. |
+| s&box | `sboxserver.kvp`, `sboxserver*.json` | Linux only. Server app 1892930. About 8 GB download. |
 
 ## s&box notes
 
