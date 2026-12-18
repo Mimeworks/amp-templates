@@ -1,5 +1,14 @@
 [
     {
+        "UpdateStageName": "Back Up Admin List",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}users.keep.json",
+        "UpdateSourceArgs": "{{$FullBaseDir}}config/users.json",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": true
+    },
+    {
         "UpdateStageName": "SteamCMD Download",
         "UpdateSourcePlatform": "All",
         "UpdateSource": "SteamCMD",
@@ -7,6 +16,15 @@
         "UpdateSourceArgs": "590830",
         "UpdateSourceVersion": "{{ServerBranch}}",
         "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Restore Admin List",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}config/users.json",
+        "UpdateSourceArgs": "{{$FullBaseDir}}users.keep.json",
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": true
     },
     {
         "UpdateStageName": "Create Steam SDK64 Directory",
