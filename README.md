@@ -20,6 +20,7 @@ Custom CubeCoders AMP Generic-module templates for games that CubeCoders doesn't
 - Players connect through the Steam relay by default, so port forwarding is optional. To join, run `status` in the AMP console to get the lobby ID, then run `connect <lobbyId>` in the s&box client console.
 - s&box no longer ships the Steam client library. The update stages copy `linux64/steamclient.so` into `.steam/sdk64` under the instance's base directory, which the template sets as `HOME`.
 - The s&box download includes a stock `config/users.json`, so each update wiped the admin list. The update stages copy `config/users.json` to `users.keep.json` before the download and copy it back after. Edit `config/users.json` as usual; the copy follows it. On a fresh install both copy steps are skipped.
+- AMP counts players from the console: a `Name [SteamID] is connected` line adds a player and `... disconnected` removes one. Names containing `: ` aren't matched, so chat lines can't add fake players. The player limit shows as 64, Puddle Pond's cap.
 - For a persistent Steam ID, put `+net_game_server_token <token>` in **Custom Arguments**. Get a token at <https://steamcommunity.com/dev/managegameservers> with app ID 590830.
 
 Reference: [s&box dedicated server docs](https://sbox.game/dev/doc/networking/dedicated-servers/).
